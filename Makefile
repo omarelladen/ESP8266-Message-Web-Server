@@ -1,4 +1,4 @@
-SRC = src
+SRC = main
 SKETCH = $(SRC)/main.ino
 PORT = /dev/ttyUSB0
 BOARD = "esp8266:esp8266:generic"
